@@ -2,7 +2,7 @@
 
 Survival analysis of retail customer churn using Cox models with time-varying covariates, out-of-time validation and customer risk assessment in R.
 
-**[View the full analysis report](docs/index.html)**
+**[View the full analysis report](https://xianglinxiong-cloud.github.io/retail-churn-survival-analysis/)**
 
 ## Key findings
 
